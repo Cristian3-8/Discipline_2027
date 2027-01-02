@@ -3,7 +3,7 @@
 ## Enero
 - [ ] **Semana 1**
   - ✅ Viernes 01 📝
-  - [ ] Sábado 02
+  - [ ] Sábado 02 📝
 - [ ] **Semana 2 (03 al 09)**
   - [ ] Domingo 03
   - [ ] Lunes 04
